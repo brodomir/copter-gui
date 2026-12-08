@@ -1,0 +1,13 @@
+[package]
+name = "copter-gui"
+version = "0.1.0"
+edition = "2021"
+description = "Classic Helicopter Caves arcade game in Rust (GUI with procedural sound)"
+license = "CC-BY-NC-4.0"
+readme = "README.md"
+keywords = ["game", "arcade", "copter", "macroquad"]
+categories = ["games"]
+
+[dependencies]
+macroquad = "0.4"
+rodio = { version = "0.20", default-features = false }
