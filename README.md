@@ -1,5 +1,7 @@
 # Copter GUI
 
+![Copter GUI Screenshot](copter-gui.png)
+
 A native desktop recreation of the classic arcade cave-flyer, written in Rust with `macroquad` and `rodio`.
 
 > Inspired by the classic **Helicopter Caves** by **seethrou.co.uk**.
